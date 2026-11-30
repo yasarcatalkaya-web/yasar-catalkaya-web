@@ -1,8 +1,16 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-11-29T11:38:17.738Z",
+  "fetchedAt": "2026-11-30T13:05:16.673Z",
   "count": 15,
   "items": [
+    {
+      "id": 19611,
+      "date": "30.11.2026",
+      "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "6802 sayılı Gider Vergileri Kanununun “Konaklama vergisi” başlıklı 34 üncü maddesinin beşinci fıkrasında yer alan vergi oranı 1 Mayıs 2026’da Resmi Gazete’de yayımlanan Cumhurbaşkanı Kararıyla 31/12/2",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19611",
+      "category": "CB-KARARI"
+    },
     {
       "id": 19590,
       "date": "27.11.2026",
@@ -114,14 +122,6 @@
       "summary": "4/3/2026 tarihli ve 10995 sayılı Cumhurbaşkanı Kararının eki Karar’ın ekindeki listede yer alan mallar için 12/9/2026 tarihinden itibaren aynı Karar uyarınca uygulanacak özel tüketim vergisi tutarları",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/18842",
       "category": "CB-KARARI"
-    },
-    {
-      "id": 18801,
-      "date": "07.09.2026",
-      "title": "Yurt Dışından Elde Edilen Kazanç ve İratlarda Vergi İstisnası Rehberi ile İnfografik Yayımlandı ",
-      "summary": "7582 sayılı Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 4 üncü maddesiyle Gelir Vergisi Kanununa eklenen mükerrer 20/D maddesi kapsamında, Türkiye’de yerleşmiş sayılan gerçek kişilerin yurt dı",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/18801",
-      "category": "REHBER"
     }
   ]
 }
