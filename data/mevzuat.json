@@ -1,8 +1,16 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-01T20:35:51.861Z",
+  "fetchedAt": "2026-12-03T01:46:15.577Z",
   "count": 15,
   "items": [
+    {
+      "id": 19649,
+      "date": "03.12.2026",
+      "title": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Resmi Gazete’de Yayımlandı",
+      "summary": "Seri:B Sıra No:21 Tahsilat Genel Tebliği ile 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 48 inci maddesinde düzenlenen tecil ve taksitlendirme müessesesi kapsamında borçluların belirl",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19649",
+      "category": "TEBLİĞ"
+    },
     {
       "id": 19611,
       "date": "30.11.2026",
@@ -114,14 +122,6 @@
       "summary": "Veraset yoluyla veya ivazsız (karşılıksız) olarak malların bir şahıstan diğer şahsa intikalinde veraset ve intikal vergisi beyannamesinin ne zaman ve nasıl verileceğine ilişkin açıklamaların yer aldığ",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/18867",
       "category": "REHBER"
-    },
-    {
-      "id": 18842,
-      "date": "11.09.2026",
-      "title": "10995 Sayılı Cumhurbaşkanı Kararı Uyarınca Uygulanacak Özel Tüketim Vergisi Tutarları",
-      "summary": "4/3/2026 tarihli ve 10995 sayılı Cumhurbaşkanı Kararının eki Karar’ın ekindeki listede yer alan mallar için 12/9/2026 tarihinden itibaren aynı Karar uyarınca uygulanacak özel tüketim vergisi tutarları",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/18842",
-      "category": "CB-KARARI"
     }
   ]
 }
