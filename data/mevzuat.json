@@ -1,8 +1,16 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-06T11:30:42.263Z",
+  "fetchedAt": "2026-12-07T12:50:31.733Z",
   "count": 15,
   "items": [
+    {
+      "id": 19691,
+      "date": "07.12.2026",
+      "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
+      "summary": "3/12/2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren Seri: B Sıra No: 21 Tahsilat Genel Tebliği ile 6183 sayılı Kanunun 48 inci maddesinde düzenlenen tecil ve taksitlendirme",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19691",
+      "category": "REHBER"
+    },
     {
       "id": 19649,
       "date": "03.12.2026",
@@ -113,14 +121,6 @@
       "title": "Engelliler İçin Vergi Rehberi ile İnfografikler Yayımlandı",
       "summary": "Anayasamızın 61 inci maddesiyle, engelli bireylerin yaşam standartlarının iyileştirilmesi ve toplum hayatına katılımlarının desteklenmesi güvence altına alınmıştır. Bu doğrultuda engelli vatandaşların",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19012",
-      "category": "REHBER"
-    },
-    {
-      "id": 18867,
-      "date": "15.09.2026",
-      "title": "Mirasçıların Vergisel Yükümlülükleri Rehberi ile Veraset ve İntikal Vergisi Broşürü Yayımlandı",
-      "summary": "Veraset yoluyla veya ivazsız (karşılıksız) olarak malların bir şahıstan diğer şahsa intikalinde veraset ve intikal vergisi beyannamesinin ne zaman ve nasıl verileceğine ilişkin açıklamaların yer aldığ",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/18867",
       "category": "REHBER"
     }
   ]
