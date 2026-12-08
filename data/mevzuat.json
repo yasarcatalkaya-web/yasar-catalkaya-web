@@ -1,8 +1,16 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-07T12:50:31.733Z",
+  "fetchedAt": "2026-12-08T14:00:04.323Z",
   "count": 15,
   "items": [
+    {
+      "id": 19707,
+      "date": "08.12.2026",
+      "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
+      "summary": "5520 sayılı Kurumlar Vergisi Kanununun 13 üncü maddesi gereğince, Tek Taraflı Peşin Fiyatlandırma Anlaşması imzalanmıştır. Kamuoyuna saygıyla duyurulur.",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19707",
+      "category": "GENEL"
+    },
     {
       "id": 19691,
       "date": "07.12.2026",
@@ -114,14 +122,6 @@
       "summary": "22-28 Eylül 2026 tarihlerinde New York'ta düzenlenen Birleşmiş Milletler (BM) 81. Genel Kurulu Yüksek Düzeyli Haftası marjında “Türkiye Cumhuriyeti Hükümeti ile El Salvador Cumhuriyeti Hükümeti Arasın",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19097",
       "category": "GENEL"
-    },
-    {
-      "id": 19012,
-      "date": "25.09.2026",
-      "title": "Engelliler İçin Vergi Rehberi ile İnfografikler Yayımlandı",
-      "summary": "Anayasamızın 61 inci maddesiyle, engelli bireylerin yaşam standartlarının iyileştirilmesi ve toplum hayatına katılımlarının desteklenmesi güvence altına alınmıştır. Bu doğrultuda engelli vatandaşların",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19012",
-      "category": "REHBER"
     }
   ]
 }
