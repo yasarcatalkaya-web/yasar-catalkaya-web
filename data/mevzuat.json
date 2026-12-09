@@ -1,8 +1,16 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-08T14:00:04.323Z",
+  "fetchedAt": "2026-12-09T16:03:27.366Z",
   "count": 15,
   "items": [
+    {
+      "id": 19720,
+      "date": "09.12.2026",
+      "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
+      "summary": "7440 sayılı Kanun kapsamında borçlarını yapılandırarak taksit ödeme seçeneğini tercih eden mükelleflerin yapılandırılan borçlarına ilişkin taksit ödemeleri devam etmektedir. Kanunun getirdiği imkânlar",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19720",
+      "category": "GENEL"
+    },
     {
       "id": 19707,
       "date": "08.12.2026",
@@ -114,14 +122,6 @@
       "summary": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 11822) 01/10/2026 tarihli ve 33387 sayılı Resmi Gazete’de yayımlanmıştır. Söz konusu Cumhurb",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19096",
       "category": "CB-KARARI"
-    },
-    {
-      "id": 19097,
-      "date": "30.09.2026",
-      "title": "Türkiye Cumhuriyeti Hükümeti ile El Salvador Cumhuriyeti Hükümeti Arasında Çifte Vergilendirmeyi Önleme Anlaşması New York’ta İmzalandı",
-      "summary": "22-28 Eylül 2026 tarihlerinde New York'ta düzenlenen Birleşmiş Milletler (BM) 81. Genel Kurulu Yüksek Düzeyli Haftası marjında “Türkiye Cumhuriyeti Hükümeti ile El Salvador Cumhuriyeti Hükümeti Arasın",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19097",
-      "category": "GENEL"
     }
   ]
 }
