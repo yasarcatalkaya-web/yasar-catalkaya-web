@@ -1,8 +1,16 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-09T16:03:27.366Z",
+  "fetchedAt": "2026-12-10T17:49:22.157Z",
   "count": 15,
   "items": [
+    {
+      "id": 19730,
+      "date": "10.12.2026",
+      "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygu",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19730",
+      "category": "CB-KARARI"
+    },
     {
       "id": 19720,
       "date": "09.12.2026",
@@ -114,14 +122,6 @@
       "summary": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 596) 11/10/2026 tarihli ve 33397 sayılı Resmi Gazete’de yayımlandı. Söz konusu Tebliğe ulaşmak için tıklayınız. Açıklayıcı Bilgi Notuna ulaşmak için tıklayını",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19152",
       "category": "VUK"
-    },
-    {
-      "id": 19096,
-      "date": "01.10.2026",
-      "title": "11822 Sayılı Cumhurbaşkanı Kararı Resmi Gazete’de Yayımlandı",
-      "summary": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 11822) 01/10/2026 tarihli ve 33387 sayılı Resmi Gazete’de yayımlanmıştır. Söz konusu Cumhurb",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19096",
-      "category": "CB-KARARI"
     }
   ]
 }
