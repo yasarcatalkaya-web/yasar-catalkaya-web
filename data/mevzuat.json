@@ -1,8 +1,24 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-17T09:22:49.626Z",
+  "fetchedAt": "2026-12-18T09:15:12.250Z",
   "count": 15,
   "items": [
+    {
+      "id": 19794,
+      "date": "18.12.2026",
+      "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) Resmi Gazete’de Yayımlandı",
+      "summary": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336) 18/12/2026 tarihli ve 33464 sayılı Resmi Gazete’de yayımlandı. Söz konusu Tebliğe ulaşmak için tıklayın",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19794",
+      "category": "GVK"
+    },
+    {
+      "id": 19787,
+      "date": "17.12.2026",
+      "title": "Başkanlığımızca Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı Hazırlanmıştır",
+      "summary": "Söz konusu Taslağın geliştirilmesi ve yayımlanmaya hazır hale getirilmesi için Başkanlığımızca çalışmalar devam etmekte olup; mevcut taslakta yer alan konuların geliştirilmesi, değiştirilmesi veya kat",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19787",
+      "category": "KDV"
+    },
     {
       "id": 19770,
       "date": "16.12.2026",
@@ -106,22 +122,6 @@
       "summary": "27/11/2026 tarihli ve 33443 sayılı Resmi Gazete’de yayımlanan 12028 sayılı Cumhurbaşkanı Kararıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci maddesine göre 13/11/2025 tarihi",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19589",
       "category": "CB-KARARI"
-    },
-    {
-      "id": 19595,
-      "date": "27.11.2026",
-      "title": "Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkında Karar (Karar Sayısı: 12027) Resmi Gazete’de Yayımlandı",
-      "summary": "26/11/2026 tarihli ve 12027 sayılı Cumhurbaşkanı Kararı ile bankalar ve finansman şirketleri dışında Türkiye’de yerleşik kişilerin Asya Altyapı Yatırım Bankasından sağladıkları kredilerde Kaynak Kulla",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19595",
-      "category": "GENEL"
-    },
-    {
-      "id": 19545,
-      "date": "24.11.2026",
-      "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 598) Resmi Gazete’de Yayımlandı",
-      "summary": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 598) 24/11/2026 tarihli ve 33440 sayılı Resmi Gazete’de yayımlandı. Söz konusu Tebliğe ulaşmak için tıkl",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19545",
-      "category": "VUK"
     }
   ]
 }
