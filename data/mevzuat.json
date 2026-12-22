@@ -1,8 +1,24 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-21T10:12:48.118Z",
+  "fetchedAt": "2026-12-22T09:54:28.039Z",
   "count": 15,
   "items": [
+    {
+      "id": 19810,
+      "date": "21.12.2026",
+      "title": "Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştır",
+      "summary": "Söz konusu Taslağın geliştirilmesi ve yayımlamaya hazır hale getirilmesi için Başkanlığımızca çalışmalar devam etmekte olup; mevcut taslakta yer alan konuların geliştirilmesi, değiştirilmesi veya katk",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19810",
+      "category": "VUK"
+    },
+    {
+      "id": 19809,
+      "date": "21.12.2026",
+      "title": "Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru",
+      "summary": "Başkanlığımızca YN ÖKC muafiyeti ve entegrasyon zorunluluğuna ilişkin Vergi Usul Kanunu Genel Tebliği (Sıra No: …) taslağı hazırlanmıştır. Söz konusu taslak Tebliğ ile ilgili görüş ve önerilerinizi 28",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19809",
+      "category": "VUK"
+    },
     {
       "id": 19794,
       "date": "18.12.2026",
@@ -105,22 +121,6 @@
       "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
       "summary": "6802 sayılı Gider Vergileri Kanununun “Konaklama vergisi” başlıklı 34 üncü maddesinin beşinci fıkrasında yer alan vergi oranı 1 Mayıs 2026’da Resmi Gazete’de yayımlanan Cumhurbaşkanı Kararıyla 31/12/2",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19611",
-      "category": "CB-KARARI"
-    },
-    {
-      "id": 19590,
-      "date": "27.11.2026",
-      "title": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Resmi Gazete’de Yayımlandı",
-      "summary": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) 27/11/2026 tarihli ve 33443 sayılı Resmi Gazete’de yayımlandı. Söz konusu Tebliğe ulaşmak için tıklayınız. Açıklayıcı Bilgi Notuna ulaşmak için tıklayınız.",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19590",
-      "category": "TEBLİĞ"
-    },
-    {
-      "id": 19589,
-      "date": "27.11.2026",
-      "title": "12028 Sayılı Cumhurbaşkanı Kararı 27/11/2026 Tarihli ve 33443 Sayılı Resmi Gazete’de Yayımlandı",
-      "summary": "27/11/2026 tarihli ve 33443 sayılı Resmi Gazete’de yayımlanan 12028 sayılı Cumhurbaşkanı Kararıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci maddesine göre 13/11/2025 tarihi",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19589",
       "category": "CB-KARARI"
     }
   ]
