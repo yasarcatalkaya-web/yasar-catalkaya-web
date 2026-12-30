@@ -1,6 +1,6 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-29T10:32:44.645Z",
+  "fetchedAt": "2026-12-30T10:24:32.636Z",
   "count": 15,
   "items": [
     {
@@ -9,6 +9,14 @@
       "title": "2027 Yılı Vergi Takvimi Yayımlandı",
       "summary": "Mükelleflerin vergisel yükümlülüklerini zamanında yerine getirebilmelerini sağlamak amacıyla hazırlanan “2027 Yılı Vergi Takvimi” kullanıma sunulmuştur. Takvimde; vergi türlerine göre beyan ve ödeme s",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19910",
+      "category": "GENEL"
+    },
+    {
+      "id": 19915,
+      "date": "30.12.2026",
+      "title": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Resmi Gazete’de Yayımlandı",
+      "summary": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi, 30/12/2026 tarihli ve 33476 sayılı Resmi Gazete’de yayımlandı. Söz konusu Tarifeye",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19915",
       "category": "GENEL"
     },
     {
@@ -114,14 +122,6 @@
       "summary": "5520 sayılı Kurumlar Vergisi Kanununun 13 üncü maddesi gereğince, Tek Taraflı Peşin Fiyatlandırma Anlaşması imzalanmıştır. Kamuoyuna saygıyla duyurulur.",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19707",
       "category": "GENEL"
-    },
-    {
-      "id": 19691,
-      "date": "07.12.2026",
-      "title": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik Yayımlandı",
-      "summary": "3/12/2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren Seri: B Sıra No: 21 Tahsilat Genel Tebliği ile 6183 sayılı Kanunun 48 inci maddesinde düzenlenen tecil ve taksitlendirme",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19691",
-      "category": "REHBER"
     }
   ]
 }
