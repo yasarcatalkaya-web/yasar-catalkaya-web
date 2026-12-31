@@ -1,6 +1,6 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2026-12-30T10:24:32.636Z",
+  "fetchedAt": "2026-12-31T10:20:15.348Z",
   "count": 15,
   "items": [
     {
@@ -10,6 +10,38 @@
       "summary": "Mükelleflerin vergisel yükümlülüklerini zamanında yerine getirebilmelerini sağlamak amacıyla hazırlanan “2027 Yılı Vergi Takvimi” kullanıma sunulmuştur. Takvimde; vergi türlerine göre beyan ve ödeme s",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19910",
       "category": "GENEL"
+    },
+    {
+      "id": 19920,
+      "date": "31.12.2026",
+      "title": "12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12188) 31/12/2026 tarihli ve 33477 sayıl",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19920",
+      "category": "CB-KARARI"
+    },
+    {
+      "id": 19919,
+      "date": "31.12.2026",
+      "title": "12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "31/12/2026 tarihli ve 33477 sayılı Resmi Gazete’de yayımlanan 12187 sayılı Cumhurbaşkanı Kararının Eki Karar ile 2006/10731 sayılı Bakanlar Kurulu Kararının Eki Kararda yapılan değişiklik ile; Devlet",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19919",
+      "category": "CB-KARARI"
+    },
+    {
+      "id": 19923,
+      "date": "31.12.2026",
+      "title": "12186 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Aynı Kanunun 12 nci Maddesinin (5) Numaralı Fıkrası Hükmünün 2027 Yılı",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19923",
+      "category": "CB-KARARI"
+    },
+    {
+      "id": 19924,
+      "date": "31.12.2026",
+      "title": "12185 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Hakkı",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19924",
+      "category": "CB-KARARI"
     },
     {
       "id": 19915,
@@ -60,14 +92,6 @@
       "category": "KDV"
     },
     {
-      "id": 19770,
-      "date": "16.12.2026",
-      "title": "“01/06/2025-31/05/2026 Tarihleri Arasında Kesinleşen ve Toplam Miktarı 5.000.000 TL'yi Aşan Tarhiyatlar Listesi\" ile \"20/11/2026 Tarihi İtibarıyla Ödenmemiş Bulunan ve 5.000.000 TL'yi Aşan Borçlu Mükellefler Listesi\" Kamuoyunun Bilgisine Sunulmuştur",
-      "summary": "213 sayılı Vergi Usul Kanununun 5 inci maddesine göre; ikmalen, re’sen veya idarece yapılan tarhiyatlar dolayısıyla kesinleşen vergi ve cezalar ile vadesi geçtiği halde ödenmemiş vergi ve cezalarının",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19770",
-      "category": "GENEL"
-    },
-    {
       "id": 19768,
       "date": "16.12.2026",
       "title": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600) Resmi Gazete’de Yayımlandı",
@@ -98,30 +122,6 @@
       "summary": "12129 sayılı Cumhurbaşkanı Kararı ile malttan üretilen biralar için uygulanan özel tüketim vergisi oranı sabit tutularak asgari maktu vergi tutarı yeniden belirlenmiştir. Karar ile, malttan üretilen b",
       "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19760",
       "category": "CB-KARARI"
-    },
-    {
-      "id": 19730,
-      "date": "10.12.2026",
-      "title": "12107 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
-      "summary": "193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygu",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19730",
-      "category": "CB-KARARI"
-    },
-    {
-      "id": 19720,
-      "date": "09.12.2026",
-      "title": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
-      "summary": "7440 sayılı Kanun kapsamında borçlarını yapılandırarak taksit ödeme seçeneğini tercih eden mükelleflerin yapılandırılan borçlarına ilişkin taksit ödemeleri devam etmektedir. Kanunun getirdiği imkânlar",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19720",
-      "category": "GENEL"
-    },
-    {
-      "id": 19707,
-      "date": "08.12.2026",
-      "title": "Peşin Fiyatlandırma Anlaşması İmzalanmıştır",
-      "summary": "5520 sayılı Kurumlar Vergisi Kanununun 13 üncü maddesi gereğince, Tek Taraflı Peşin Fiyatlandırma Anlaşması imzalanmıştır. Kamuoyuna saygıyla duyurulur.",
-      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19707",
-      "category": "GENEL"
     }
   ]
 }
