@@ -1,6 +1,15 @@
 {
   "source": "gib.gov.tr/duyuru-arsivi/mevzuat",
-  "fetchedAt": "2027-01-01T10:46:46.349Z",
-  "count": 0,
-  "items": []
+  "fetchedAt": "2027-01-02T09:58:36.689Z",
+  "count": 1,
+  "items": [
+    {
+      "id": 19909,
+      "date": "02.01.2027",
+      "title": "Motorlu Taşıtlar Vergisi 1. Taksit Ödeme Dönemi Başladı",
+      "summary": "2027 yılına ait Motorlu Taşıtlar Vergisinin (MTV) 1. taksit ödeme dönemi 1 Ocak 2027 tarihinde başladı. Son gün 1 Şubat 2027. Dijital Vergi Dairesinden (dijital.gib.gov.tr) MTV Ödeme alanına şifre gir",
+      "url": "https://gib.gov.tr/duyuru-arsivi/mevzuat/19909",
+      "category": "GENEL"
+    }
+  ]
 }
